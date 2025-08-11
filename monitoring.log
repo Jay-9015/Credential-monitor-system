@@ -1,0 +1,72 @@
+nohup: ignoring input
+2025-07-14 00:24:10,760 - INFO - ✅ Blob storage initialized
+2025-07-14 00:24:10,760 - INFO - 🚀 Starting Credential Monitoring Scheduler...
+2025-07-14 00:24:10,760 - INFO - 🔍 Running initial monitoring check...
+2025-07-14 00:24:10,760 - INFO - 🔍 Starting simplified monitoring cycle...
+2025-07-14 00:24:10,861 - INFO - 👥 Monitoring 5 employees
+2025-07-14 00:24:10,861 - INFO - 🔍 Checking kumar.shibu.shivam@gmail.com...
+2025-07-14 00:24:10,863 - INFO - ✅ kumar.shibu.shivam@gmail.com already processed - skipping
+2025-07-14 00:24:10,863 - INFO - 🔍 Checking test.user@company.com...
+2025-07-14 00:24:10,864 - INFO - ✅ test.user@company.com already processed - skipping
+2025-07-14 00:24:10,864 - INFO - 🔍 Checking security@company.com...
+2025-07-14 00:24:10,866 - INFO - ✅ security@company.com already processed - skipping
+2025-07-14 00:24:10,867 - INFO - 🔍 Checking admin@company.com...
+2025-07-14 00:24:10,868 - INFO - ✅ admin@company.com already processed - skipping
+2025-07-14 00:24:10,868 - INFO - 🔍 Checking sh913516@gmail.com...
+2025-07-14 00:24:13,448 - WARNING - 🚨 Found 1 breaches for sh913516@gmail.com
+2025-07-14 00:24:13,449 - INFO -   - InternetArchive
+2025-07-14 00:24:15,173 - INFO - ✅ Created combined alert 5 for employee 5 with 1 breaches
+2025-07-14 00:24:15,176 - INFO - Request URL: 'https://credentialstore8374.blob.core.windows.net/breach-data/employee_sh913516_gmail.com_20250714_002415.json'
+Request method: 'PUT'
+Request headers:
+    'Content-Length': '437'
+    'x-ms-blob-type': 'REDACTED'
+    'x-ms-version': 'REDACTED'
+    'Content-Type': 'application/octet-stream'
+    'Accept': 'application/xml'
+    'User-Agent': 'azsdk-python-storage-blob/12.25.1 Python/3.12.3 (Linux-6.11.0-1018-azure-x86_64-with-glibc2.39)'
+    'x-ms-date': 'REDACTED'
+    'x-ms-client-request-id': 'df7a80d9-6048-11f0-b413-6045bdaa7dad'
+    'Authorization': 'REDACTED'
+A body is sent with the request
+2025-07-14 00:24:15,242 - INFO - Response status: 201
+Response headers:
+    'Content-Length': '0'
+    'Content-MD5': 'REDACTED'
+    'Last-Modified': 'Mon, 14 Jul 2025 00:24:15 GMT'
+    'ETag': '"0x8DDC26CC3B85D68"'
+    'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
+    'x-ms-request-id': '34969d10-c01e-0075-4d55-f4897d000000'
+    'x-ms-client-request-id': 'df7a80d9-6048-11f0-b413-6045bdaa7dad'
+    'x-ms-version': 'REDACTED'
+    'x-ms-content-crc64': 'REDACTED'
+    'x-ms-request-server-encrypted': 'REDACTED'
+    'Date': 'Mon, 14 Jul 2025 00:24:14 GMT'
+2025-07-14 00:24:15,242 - INFO - 📁 Combined breach data stored: employee_sh913516_gmail.com_20250714_002415.json
+2025-07-14 00:24:17,596 - INFO - ✅ Combined breach alert sent for sh913516@gmail.com
+2025-07-14 00:24:17,596 - INFO - ✅ Combined alert email sent to admin for sh913516@gmail.com
+2025-07-14 00:24:17,711 - INFO - 🚨 ALERT CREATED: sh913516@gmail.com - 1 breaches (low)
+2025-07-14 00:24:19,711 - INFO - ✅ Monitoring completed. 1 employees processed.
+2025-07-14 00:24:19,900 - INFO - ✅ Scheduler started successfully!
+2025-07-14 00:24:19,900 - INFO - 📅 Monitoring checks will run every 30 minutes
+2025-07-14 00:24:19,900 - INFO - 📧 Daily summaries will be sent at 09:00
+2025-07-14 00:24:20,072 - INFO - ✅ Blob storage initialized
+2025-07-14 00:24:20,082 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.0.0.4:5000
+2025-07-14 00:24:20,082 - INFO - [33mPress CTRL+C to quit[0m
+2025-07-14 00:24:20,083 - INFO -  * Restarting with stat
+2025-07-14 00:24:20,422 - INFO - ✅ Blob storage initialized
+2025-07-14 00:24:20,428 - WARNING -  * Debugger is active!
+2025-07-14 00:24:20,430 - INFO -  * Debugger PIN: 929-607-893
+2025-07-14 00:24:23,592 - INFO - 60.243.250.211 - - [14/Jul/2025 00:24:23] "GET / HTTP/1.1" 200 -
+2025-07-14 00:29:24,572 - INFO - 60.243.250.211 - - [14/Jul/2025 00:29:24] "GET / HTTP/1.1" 200 -
+2025-08-06 05:18:39,676 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.20:5000
+2025-08-06 05:18:39,677 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-06 05:18:39,771 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-06 05:18:41,794 - WARNING -  * Debugger is active!
+2025-08-06 05:18:41,820 - INFO -  * Debugger PIN: 113-496-381

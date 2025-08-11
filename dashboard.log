@@ -1,0 +1,15 @@
+nohup: ignoring input
+2025-07-14 00:24:20,072 - INFO - ✅ Blob storage initialized
+ * Serving Flask app 'app'
+ * Debug mode: on
+2025-07-14 00:24:20,082 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.0.0.4:5000
+2025-07-14 00:24:20,082 - INFO - [33mPress CTRL+C to quit[0m
+2025-07-14 00:24:20,083 - INFO -  * Restarting with stat
+2025-07-14 00:24:20,422 - INFO - ✅ Blob storage initialized
+2025-07-14 00:24:20,428 - WARNING -  * Debugger is active!
+2025-07-14 00:24:20,430 - INFO -  * Debugger PIN: 929-607-893
+2025-07-14 00:24:23,592 - INFO - 60.243.250.211 - - [14/Jul/2025 00:24:23] "GET / HTTP/1.1" 200 -
+2025-07-14 00:29:24,572 - INFO - 60.243.250.211 - - [14/Jul/2025 00:29:24] "GET / HTTP/1.1" 200 -
